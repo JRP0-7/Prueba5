@@ -116,7 +116,7 @@ public class main extends JFrame implements ActionListener {
             salida += "No se encontraron archivos que coincidan con los criterios.\n";
         }
 
-        String c = "Se encontraron " + cantidad + " que cumplan con los requisitos";
+        String c = "Se encontraron " + cantidad + " que cumplan con los requisitos\n";
         txtResultado.setText(c +  salida);
     }
 }
